@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.*
+
+# Raw and processed data
+data/
+datasets/
+*.csv
+*.parquet
+*.xlsx
+*.xls
+
+# Model artifacts - review before publishing
+models/*.pkl
+artifacts/*.pkl
+*.joblib
+
+# Model tracking
+mlruns/
+mlartifacts/
+
+# Generated reports
+outputs/
+reports/generated/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
